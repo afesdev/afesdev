@@ -1,56 +1,28 @@
-# afesdev · sitio web
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=afesdev"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=afesdev&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260925239%3Fv%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=afesdev&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260925239%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of afesdev's projects" />
+</picture></a>
 
-Sitio personal hecho con [Astro](https://astro.build): servicios, información y
-una página por cada app con funciones, capturas y videos.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=afesdev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=afesdev&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-## Comandos
+<a href="https://github.com/afesdev">GitHub</a>
 
-```bash
-npm install        # la primera vez
-npm run dev        # http://localhost:4321
-npm run build      # genera el sitio en dist/
-npm run preview    # revisa lo que quedó en dist/
-```
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=afesdev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=afesdev&mode=dark&v=2026-11-11" width="100%" alt="About afesdev: Open-source maintainer" />
+</picture>
 
-## Dónde se cambia cada cosa
+### Up close
 
-| Qué | Archivo |
-| --- | --- |
-| Nombre, correo, redes, servicios, pasos y tecnologías | `src/data/sitio.ts` |
-| Textos, capturas, videos y cifras de cada app | `src/content/apps/<app>.md` |
-| Política de privacidad de cada app (`/apps/<app>/privacidad`) | `src/content/privacidad/<app>.md` |
-| Número de WhatsApp del botón flotante | `src/data/sitio.ts` → `whatsapp.numero` |
-| Imágenes de las apps (se optimizan solas) | `src/assets/apps/<app>/` |
-| Videos (con su portada .jpg) | `public/videos/<app>/` |
-| Colores y estilos generales | `src/styles/global.css` |
-| Cabecera y pie de página | `src/layouts/Base.astro` |
+<a href="https://github.com/afesdev/afesdev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=afesdev&i=0&r=afesdev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=afesdev&i=0&r=afesdev&mode=dark&v=2026-11-11" width="49%" alt="afesdev: " /></picture></a> <a href="https://github.com/afesdev/legal-pages-aprendecsharp"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=afesdev&i=1&r=legal-pages-aprendecsharp&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=afesdev&i=1&r=legal-pages-aprendecsharp&mode=dark&v=2026-11-11" width="49%" alt="legal-pages-aprendecsharp: " /></picture></a>
+<a href="https://github.com/afesdev/Productividad"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=afesdev&i=2&r=Productividad&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=afesdev&i=2&r=Productividad&mode=dark&v=2026-11-11" width="49%" alt="Productividad: " /></picture></a> <a href="https://github.com/afesdev/laburo-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=afesdev&i=3&r=laburo-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=afesdev&i=3&r=laburo-app&mode=dark&v=2026-11-11" width="49%" alt="laburo-app: App móvil Flutter del portafolio de profesionales. Cliente oficial de la API Laburo." /></picture></a>
 
-## Agregar una app nueva
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=afesdev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=afesdev&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-1. Pon sus imágenes en `src/assets/apps/<app>/` (icono, destacado, capturas y pantallas).
-2. Pon sus videos en `public/videos/<app>/`, cada `.mp4` con un `.jpg` del mismo nombre.
-3. Copia `src/content/apps/financially.md` como `<app>.md` y cambia los datos.
-   La página queda en `/apps/<app>`.
-
-`scripts/copiar-medios.sh` vuelve a copiar las imágenes y videos de Aprende C# y
-Financially desde las carpetas `store/` de cada proyecto.
-
-## SEO
-
-- **Dominio:** `site` en `astro.config.mjs` (`https://afesdev.site`). Si cambias de dominio, cámbialo ahí.
-- **Mapa del sitio y robots.txt:** se generan solos al compilar (`sitemap-index.xml`, `robots.txt`).
-- **Título y descripción en Google:** portada en `src/data/sitio.ts`; cada app en el campo `seo` de su `.md`.
-- **Imagen al compartir:** la portada usa `public/og-sitio.png` (`bash scripts/generar-og.sh` la regenera desde `scripts/og-sitio.html`); cada app usa su gráfico destacado.
-- **Datos estructurados:** se arman en `src/layouts/Base.astro` (sitio y desarrollador) y en `src/pages/apps/[id].astro` (app y migas de pan).
-
-## Actualizar las cifras
-
-En Play Console → la app → **Producción**, el "Resumen del canal" muestra las
-descargas y los países. Copia esos números en `cifras` del `.md` de la app y
-cambia `cifrasActualizadas` en `src/data/sitio.ts`. Las descargas se muestran
-redondeadas hacia abajo (71 → "+70").
-
-## Financially en producción
-
-Cuando salga de prueba, en `src/content/apps/financially.md` cambia
-`estado: en-prueba` por `estado: publicada` y descomenta `playUrl`.
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=afesdev">GitSkins</a></sub>
